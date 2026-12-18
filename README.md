@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.11** — 2026-12-17
+  - Connects to KVRNL's new license and update servers for faster, more reliable checks.
+  - If your PC is released from your account, Synthesize Me now locks at its next regular license check.
+
 **v1.0.10** — 2026-09-26
   - New in Settings: Send usage info to KVRNL. It shares which features you use (like tunes, style packs, exports and recordings), any errors, how long you make music, and basic details about your PC such as its Windows version, language and screen size. This helps us find and fix problems faster. It never sends your music, your sounds or any file names.
   - Usage info is on by default and you can switch it off anytime. Switching it off also deletes anything not yet sent. When you're offline, it waits on your computer and goes out later.
@@ -99,15 +103,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Three new lo-fi packs: Rainy day (soft choir chords), Jazz hop (swung keys and a walking bass) and Sunset tape (warm bells). The original lo-fi pack is now called Lo-fi: Late night.
   - Two blues packs: Blues shuffle, a classic 12-bar shuffle in E with a boogie bassline, and Slow minor blues, a moody 12-bar in A minor with bluesy licks.
   - The style picker is now grouped by genre (Hip-hop & lo-fi, Dance & electronic, Groove & world, Blues), and Reggaeton gained a shouted "Hey!".
-
-**v1.0.6** — 2026-09-25
-  - Seven drum kits. One switch swaps all eight drums at once: Classic, 808, 909 House, Lo-fi, Trap, Techno and Acoustic. Each kit has its own character, from warm and clean to crunchy and driven.
-  - 36 drum sounds to pick from. Click any row's name to choose its sound, from new kicks, snares, hats and cymbals to cowbell, shaker, conga, bongo, tambourine, woodblock, an 808 boom and FX like risers, impacts, lasers and vinyl crackle. Every row also has Tune and Length controls.
-  - Two melody tracks, Lead and Bass, that play at the same time, each with its own sound, octave, length and volume. Thirteen instrument sounds, including sub bass, 808 bass, lead, supersaw, chiptune, pad, keys, pluck and bells.
-  - Style starter packs. Press New and pick Boom bap, Trap, House, Techno, Drum & bass, Lo-fi, Reggaeton, Afrobeats or Funk. Each one loads the right kit, tempo, swing, a bassline and three patterns already chained into a song. Undo takes you straight back.
-  - Use your own sounds. Drag a WAV or MP3 onto any drum row and it becomes that drum. It's saved with your project and remembered next time you open the app.
-  - Groove tools. Right-click any step for its level, hi-hat style rolls of 2, 3 or 4 hits, and a chance setting so the beat varies each time round. On the melody side, a scale lock keeps every note in key and chord mode places a whole chord with one click.
-  - Dropping a file anywhere in the window can no longer take you away from the app, and dropping a saved project opens it.
 
 Full history → **[kvrnl.io/changelog/synthesize-me](https://kvrnl.io/changelog/synthesize-me/)**
 
