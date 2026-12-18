@@ -71,6 +71,10 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.13** — 2026-12-18
+  - The Manage license button now opens your KVRNL account, where you can see your key and release a PC.
+  - Settings now shows your version until an update check has finished, instead of saying you're up to date before checking.
+
 **v1.0.12** — 2026-12-17
   - If KVRNL blocks an account or PC, Synthesize Me now shows a notice and removes itself from that PC. Your projects, sounds and exported files are never touched.
 
@@ -90,14 +94,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - Your license is now stored in a protected form that only works on this computer, so it can't be copied or tampered with. The app still works offline for up to 14 days after it last checked in.
   - If your license is switched off while the app is open, music now stops and the app is covered until you activate again. Your work is kept and comes back as it was.
   - The activation window now fits smaller and zoomed screens and can be resized, so nothing gets cut off.
-
-**v1.0.8** — 2026-09-25
-  - Twelve complete songs are built in. Press the new Tunes button and pick one: it starts playing right away, 2 to 3 minutes long, with intros, breaks and endings. Four are lo-fi (Midnight Study, Coffee Shop Rain, Rooftop Sunset, Tape Memory), plus a chill one, boom bap, trap, a 12-bar blues shuffle, house, techno, afrobeats and funk. Every tune loads as real patterns and a song chain, so you can change any drum, note or sound and export it as a WAV.
-  - Proper mastering. Everything you hear and everything you export now passes through a master section with a limiter and a soft safety stage, so a busy mix can never crackle, distort or clip, no matter how many sounds stack up. Exported WAV files are also brought up to a consistent level and finished cleanly at both ends.
-  - Smoother playback. The app queues audio further ahead and keeps its timing steady even while another window is in front, and the visualizer is lighter, so the sound stays clean when the screen is busy.
-  - The Lo-fi kit's crunch is warmer and less harsh, its vinyl crackle is quieter, and recorded or dropped-in sounds start and end without a click.
-  - Melody notes can now be a half bar or a whole bar long, which is what pads and choirs need. The song chain can hold up to 64 patterns, and the bottom bar shows where you are in the song as a clock.
-  - The New window now has two tabs, Full tunes and Styles, and the welcome screen and guide point to the tunes first.
 
 Full history → **[kvrnl.io/changelog/synthesize-me](https://kvrnl.io/changelog/synthesize-me/)**
 
