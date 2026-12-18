@@ -71,6 +71,9 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.12** — 2026-12-17
+  - If KVRNL blocks an account or PC, Synthesize Me now shows a notice and removes itself from that PC. Your projects, sounds and exported files are never touched.
+
 **v1.0.11** — 2026-12-17
   - Connects to KVRNL's new license and update servers for faster, more reliable checks.
   - If your PC is released from your account, Synthesize Me now locks at its next regular license check.
@@ -95,14 +98,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - The Lo-fi kit's crunch is warmer and less harsh, its vinyl crackle is quieter, and recorded or dropped-in sounds start and end without a click.
   - Melody notes can now be a half bar or a whole bar long, which is what pads and choirs need. The song chain can hold up to 64 patterns, and the bottom bar shows where you are in the song as a clock.
   - The New window now has two tabs, Full tunes and Styles, and the welcome screen and guide point to the tunes first.
-
-**v1.0.7** — 2026-09-25
-  - New to making music? Synthesize Me now shows you around. A welcome screen on first launch offers a ready-made song, a quick tour, or the freedom to explore. The tour points at each part of the app and explains it in plain English. Press ? anytime for the new Guide, with simple how-tos for beats, sounds, vocals, melodies, songs and saving.
-  - Record your voice. Press Rec next to a drum row's sound, count in 3-2-1, and sing, rap or shout up to 6 seconds. Play it back, flip it backwards if you like, and it becomes that row's sound. Tip: start your beat first and wear headphones to sing along.
-  - Built-in vocals. Six new vocal sounds for the drum rows, Hey, Yeah, Ah, Oh, Ooh and Huh, plus Choir aah, Choir ooh and Vox lead for the melody tracks.
-  - Three new lo-fi packs: Rainy day (soft choir chords), Jazz hop (swung keys and a walking bass) and Sunset tape (warm bells). The original lo-fi pack is now called Lo-fi: Late night.
-  - Two blues packs: Blues shuffle, a classic 12-bar shuffle in E with a boogie bassline, and Slow minor blues, a moody 12-bar in A minor with bluesy licks.
-  - The style picker is now grouped by genre (Hip-hop & lo-fi, Dance & electronic, Groove & world, Blues), and Reggaeton gained a shouted "Hey!".
 
 Full history → **[kvrnl.io/changelog/synthesize-me](https://kvrnl.io/changelog/synthesize-me/)**
 
