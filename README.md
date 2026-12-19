@@ -71,6 +71,15 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
 
 ## What's new
 
+**v1.0.14** — 2026-12-18
+  - A fresh new look, shared with the other KVRNL apps.
+  - Settings now open in their own window: General, Guide, Shortcuts, Updates, Account, Help & support and About.
+  - Report a problem from inside the app, with an optional screenshot.
+  - New Account page shows your license and this PC, with a link to manage your account.
+  - See what's new in each update on the Updates page.
+  - The activation window keeps its links at the bottom, always in view.
+  - Synthesize Me now opens and keeps getting updates even if one part of it runs into a problem.
+
 **v1.0.13** — 2026-12-18
   - The Manage license button now opens your KVRNL account, where you can see your key and release a PC.
   - Settings now shows your version until an update check has finished, instead of saying you're up to date before checking.
@@ -86,14 +95,6 @@ none of your files. Full policy: **[kvrnl.io/privacy](https://kvrnl.io/privacy/)
   - New in Settings: Send usage info to KVRNL. It shares which features you use (like tunes, style packs, exports and recordings), any errors, how long you make music, and basic details about your PC such as its Windows version, language and screen size. This helps us find and fix problems faster. It never sends your music, your sounds or any file names.
   - Usage info is on by default and you can switch it off anytime. Switching it off also deletes anything not yet sent. When you're offline, it waits on your computer and goes out later.
   - The About page now reads: works fully offline, and your music stays on your machine.
-
-**v1.0.9** — 2026-09-25
-  - A brand-new activation screen. If you got Synthesize Me from GitHub or a friend, it now explains exactly how to get your free key, in three steps: create a free KVRNL account, claim Synthesize Me on its page, then paste the key. Each step has a button that opens the right page on kvrnl.io.
-  - Activating is quicker. When you come back from the website with your key copied, it fills itself in. A Paste button handles keys copied with extra spaces, line breaks or surrounding text, and pressing Enter twice no longer sends the key twice.
-  - Clearer help when something goes wrong. Every problem now says what happened in plain words and offers the next step, like Open my account when your key is in use on another computer, or Try again when you're offline.
-  - Your license is now stored in a protected form that only works on this computer, so it can't be copied or tampered with. The app still works offline for up to 14 days after it last checked in.
-  - If your license is switched off while the app is open, music now stops and the app is covered until you activate again. Your work is kept and comes back as it was.
-  - The activation window now fits smaller and zoomed screens and can be resized, so nothing gets cut off.
 
 Full history → **[kvrnl.io/changelog/synthesize-me](https://kvrnl.io/changelog/synthesize-me/)**
 
